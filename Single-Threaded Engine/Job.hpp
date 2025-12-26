@@ -6,8 +6,8 @@
 
 struct JobResult {
     bool success;
-    std::string message;  // e.g. "OK" or "Failed: <reason>"
-    int value;            // example numeric output
+    std::string message;  
+    int value;            
 };
 
 class Job {
@@ -16,4 +16,4 @@ public:
     virtual JobResult run() = 0;
 };
 
-#endif // JOB_HPP
+#endif

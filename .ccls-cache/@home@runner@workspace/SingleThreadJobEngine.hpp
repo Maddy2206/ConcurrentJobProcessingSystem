@@ -1,3 +1,6 @@
+#ifndef SINGLE_THREAD_JOB_ENGINE_HPP
+#define SINGLE_THREAD_JOB_ENGINE_HPP
+
 #include "Job.hpp"
 
 class SingleThreadJobEngine {
@@ -13,3 +16,4 @@ public:
     }
 };
 
+#endif 

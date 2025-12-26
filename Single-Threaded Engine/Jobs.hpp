@@ -1,3 +1,6 @@
+#ifndef JOBS_HPP
+#define JOBS_HPP
+
 #include "Job.hpp"
 
 class SumRangeJob : public Job {
@@ -53,3 +56,5 @@ class FailingJob : public Job {
     return JobResult{false, "Failed: runtime error", 0};
   };
 };
+
+#endif
