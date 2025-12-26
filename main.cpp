@@ -1,8 +1,8 @@
 #include <iostream>
 #include <string>
 #include<vector>
-#include "Jobs.hpp"
-#include "SingleThreadJobEngine.hpp"
+#include "Single-Threaded Engine/Jobs.hpp"
+#include "Single-Threaded Engine/SingleThreadJobEngine.hpp"
 
 
 int main() { 
